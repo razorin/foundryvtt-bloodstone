@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "BsFirPistol00001",
+    "name": "Pistola",
+    "type": "armaFuego",
+    "img": "systems/bloodstone/assets/icons/arma-fuego.svg",
+    "system": {
+      "equipado": false,
+      "bloqueo": 4,
+      "aturdir": 6,
+      "costeBloqueo": 1,
+      "costeAturdir": 2,
+      "balas": { "value": 6, "max": 6 },
+      "descripcion": "<p>Pistola rápida de cazador, ideal para interrumpir ataques enemigos en el instante preciso. <strong>Bloqueo:</strong> 4+ · <strong>Aturdir:</strong> 6+.</p>"
+    }
+  },
+  {
+    "_id": "BsFirRifle000002",
+    "name": "Rifle",
+    "type": "armaFuego",
+    "img": "systems/bloodstone/assets/icons/arma-fuego.svg",
+    "system": {
+      "equipado": false,
+      "bloqueo": 5,
+      "aturdir": 5,
+      "costeBloqueo": 1,
+      "costeAturdir": 2,
+      "balas": { "value": 6, "max": 6 },
+      "descripcion": "<p>Rifle equilibrado de cañón largo, versátil tanto para detener embestidas como para desestabilizar horrores. <strong>Bloqueo:</strong> 5+ · <strong>Aturdir:</strong> 5+.</p>"
+    }
+  },
+  {
+    "_id": "BsFirTrabuc00003",
+    "name": "Trabuco",
+    "type": "armaFuego",
+    "img": "systems/bloodstone/assets/icons/arma-fuego.svg",
+    "system": {
+      "equipado": false,
+      "bloqueo": 6,
+      "aturdir": 4,
+      "costeBloqueo": 1,
+      "costeAturdir": 2,
+      "balas": { "value": 6, "max": 6 },
+      "descripcion": "<p>Arma de boca ancha cuya descarga atronadora sacude y aturde con facilidad a las criaturas de la noche. <strong>Bloqueo:</strong> 6+ · <strong>Aturdir:</strong> 4+.</p>"
+    }
+  }
+]

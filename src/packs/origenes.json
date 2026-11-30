@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "BsOrigNoble00001",
+    "name": "Descendiente de la nobleza",
+    "type": "origen",
+    "img": "systems/bloodstone/assets/icons/origen.svg",
+    "system": {
+      "habilidadUnica": "+1d cuando recargas",
+      "bonoRecarga": 1,
+      "descripcion": "<p>La sangre azul aún corre por tus venas, marcada por la disciplina marcial de tu estirpe. <strong>Habilidad única:</strong> ganas <strong>+1d</strong> automático en tus tiradas de Recarga.</p>"
+    }
+  },
+  {
+    "_id": "BsOrigDesper0002",
+    "name": "Desperdicio humano",
+    "type": "origen",
+    "img": "systems/bloodstone/assets/icons/origen.svg",
+    "system": {
+      "habilidadUnica": "Ninguna",
+      "bonoRecarga": 0,
+      "descripcion": "<p>Nadie esperaba nada de ti y nada tienes que perder. Sobrevivir a la noche de luna de sangre es tu único propósito. <strong>Habilidad única:</strong> ninguna.</p>"
+    }
+  },
+  {
+    "_id": "BsOrigInfanc0003",
+    "name": "Infancia problemática",
+    "type": "origen",
+    "img": "systems/bloodstone/assets/icons/origen.svg",
+    "system": {
+      "habilidadUnica": "Siempre sabes cuándo alguien miente",
+      "bonoRecarga": 0,
+      "descripcion": "<p>Creciste entre engaños, sombras y promesas rotas; ninguna falsedad escapa a tu mirada. <strong>Habilidad única:</strong> siempre sabes cuándo alguien miente.</p>"
+    }
+  },
+  {
+    "_id": "BsOrigPasado0004",
+    "name": "Pasado violento",
+    "type": "origen",
+    "img": "systems/bloodstone/assets/icons/origen.svg",
+    "system": {
+      "habilidadUnica": "+efecto cuando das rienda suelta a la violencia física",
+      "bonoRecarga": 0,
+      "descripcion": "<p>Tu cuerpo recuerda el peso del hierro y el crujido de los huesos antes que las palabras. <strong>Habilidad única:</strong> +efecto cuando das rienda suelta a la violencia física.</p>"
+    }
+  },
+  {
+    "_id": "BsOrigUltimo0005",
+    "name": "Último superviviente",
+    "type": "origen",
+    "img": "systems/bloodstone/assets/icons/origen.svg",
+    "system": {
+      "habilidadUnica": "Siempre actúas primero",
+      "bonoRecarga": 0,
+      "descripcion": "<p>Cuando todos cayeron a tu alrededor, tus instintos te mantuvieron con vida. <strong>Habilidad única:</strong> siempre actúas primero.</p>"
+    }
+  }
+]

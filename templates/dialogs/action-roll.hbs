@@ -1,0 +1,87 @@
+<form class="bs-dialog-form">
+  {{#if isWeapon}}
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">{{weaponName}}</div>
+    <div class="bs-dialog-banner-sub">{{weaponModeLabel}} · Coste: <strong>{{weaponCost}} Aguante</strong></div>
+    {{#if weaponTrait}}
+    <div class="bs-dialog-banner-trait"><i class="fas fa-sparkles"></i> {{weaponTrait}}</div>
+    {{/if}}
+  </div>
+  {{/if}}
+
+  <div class="bs-form-row">
+    <label for="bs-attr">{{localize "BLOODSTONE.Rolls.Atributo"}}</label>
+    <select id="bs-attr" name="atributo">
+      {{#each atributos}}
+      <option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}} ({{value}}d)</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-aguante">{{localize "BLOODSTONE.Rolls.AguanteExtra"}}</label>
+    <select id="bs-aguante" name="aguanteExtra">
+      {{#each aguanteOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  {{#if allowBlood}}
+  <div class="bs-form-row">
+    <label for="bs-sangre">{{localize "BLOODSTONE.Rolls.SangreImbuir"}}</label>
+    <select id="bs-sangre" name="sangre">
+      {{#each sangreOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+  {{/if}}
+
+  <div class="bs-form-grid-2">
+    <div class="bs-form-row">
+      <label for="bs-situacion">{{localize "BLOODSTONE.Rolls.Situacion"}}</label>
+      <select id="bs-situacion" name="situacion">
+        {{#each situaciones}}
+        <option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+        {{/each}}
+      </select>
+    </div>
+
+    <div class="bs-form-row">
+      <label for="bs-efecto">{{localize "BLOODSTONE.Rolls.Efecto"}}</label>
+      <select id="bs-efecto" name="efecto">
+        {{#each efectos}}
+        <option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+        {{/each}}
+      </select>
+    </div>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-mod">{{localize "BLOODSTONE.Rolls.Modificador"}}</label>
+    <select id="bs-mod" name="modificador">
+      {{#each modificadorOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-checks">
+    <label class="bs-check-row">
+      <input type="checkbox" name="ayuda" />
+      <span>{{localize "BLOODSTONE.Rolls.Ayuda"}}</span>
+    </label>
+
+    <label class="bs-check-row bs-check-special" data-special-armor-row {{#unless showSpecialArmorInitial}}hidden{{/unless}}>
+      <input type="checkbox" name="usarArmaduraEspecial" />
+      <span>{{localize "BLOODSTONE.Rolls.UsarArmaduraEspecial"}} ({{specialArmorName}}: {{specialArmorDesc}})</span>
+    </label>
+  </div>
+
+  <div class="bs-pool-preview">
+    <span class="bs-pool-label">{{localize "BLOODSTONE.Rolls.DadosTotales"}}:</span>
+    <strong class="bs-pool-value" data-pool-total>0d6</strong>
+    <span class="bs-pool-zero" data-pool-zero hidden>{{localize "BLOODSTONE.Rolls.ModoCero"}}</span>
+  </div>
+</form>

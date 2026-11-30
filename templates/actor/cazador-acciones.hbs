@@ -1,0 +1,114 @@
+<section class="tab bs-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="acciones">
+  {{!-- EL TALLER --}}
+  <div class="bs-panel-card bs-taller-panel">
+    <div class="bs-panel-head">
+      <div>
+        <h3><i class="fas fa-moon"></i> {{localize "BLOODSTONE.Taller.Title"}}</h3>
+        <p class="bs-taller-sub">{{localize "BLOODSTONE.Taller.Subtitle"}}</p>
+      </div>
+      <div class="bs-taller-status">
+        <span class="bs-taller-pill">Acciones restantes: <strong>{{system.taller.accionesRestantes}} / 2</strong></span>
+        <button type="button" class="bs-mini-btn" data-action="tallerReset" data-tooltip="Reiniciar visitas al Taller">
+          <i class="fas fa-undo"></i> {{localize "BLOODSTONE.Taller.Reiniciar"}}
+        </button>
+      </div>
+    </div>
+
+    <div class="bs-taller-grid">
+      <div class="bs-taller-card">
+        <div class="bs-taller-card-title">{{localize "BLOODSTONE.Taller.Rezar"}}</div>
+        <p>{{localize "BLOODSTONE.Taller.RezarDesc"}}</p>
+        <button type="button" class="bs-action-btn" data-action="tallerRezar">
+          <span class="bs-btn-main"><i class="fas fa-dice-d6"></i> Rezar ({{lowestAttr.label}}: {{lowestAttr.value}}d)</span>
+        </button>
+      </div>
+
+      <div class="bs-taller-card">
+        <div class="bs-taller-card-title">{{localize "BLOODSTONE.Taller.Reparar"}}</div>
+        <p>{{localize "BLOODSTONE.Taller.RepararDesc"}}</p>
+        <button type="button" class="bs-action-btn" data-action="tallerReparar">
+          <span class="bs-btn-main"><i class="fas fa-hammer"></i> Reparar Armadura</span>
+        </button>
+      </div>
+
+      <div class="bs-taller-card">
+        <div class="bs-taller-card-title">{{localize "BLOODSTONE.Taller.Reponer"}}</div>
+        <p>{{localize "BLOODSTONE.Taller.ReponerDesc"}}</p>
+        <button type="button" class="bs-action-btn" data-action="tallerReponer">
+          <span class="bs-btn-main"><i class="fas fa-sync-alt"></i> Reponer Balas</span>
+        </button>
+      </div>
+
+      <div class="bs-taller-card">
+        <div class="bs-taller-card-title">{{localize "BLOODSTONE.Taller.Altar"}}</div>
+        <p>{{localize "BLOODSTONE.Taller.AltarDesc"}}</p>
+        <button type="button" class="bs-action-btn bs-btn-arcane" data-action="tallerAltar">
+          <span class="bs-btn-main"><i class="fas fa-eye"></i> Consagrar Runa (-4 Lucidez)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  {{!-- ACCIONES ESPECIALES --}}
+  <div class="bs-section-block">
+    <div class="bs-section-heading">
+      <h2>{{localize "BLOODSTONE.SpecialActions.Title"}}</h2>
+    </div>
+
+    <div class="bs-specials-grid">
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.Resistir"}}</h4>
+          <button type="button" class="bs-mini-btn bs-mini-resist" data-action="rollResistance">
+            <i class="fas fa-shield-alt"></i> Tirar ({{system.aguante.value}}d)
+          </button>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.ResistirDesc"}}</p>
+      </div>
+
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.Ayudar"}}</h4>
+          <button type="button" class="bs-mini-btn" data-action="actionAyudar">
+            <i class="fas fa-hands-helping"></i> -2 Aguante
+          </button>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.AyudarDesc"}}</p>
+      </div>
+
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.InvocarEspiritus"}}</h4>
+          <button type="button" class="bs-mini-btn bs-mini-arcane" data-action="actionInvocar">
+            <i class="fas fa-bell"></i> Tañer Campana
+          </button>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.InvocarEspiritusDesc"}}</p>
+      </div>
+
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.Perseverar"}}</h4>
+          <span class="bs-ref-tag">+1d / Aguante</span>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.PerseverarDesc"}}</p>
+      </div>
+
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.Preparar"}}</h4>
+          <span class="bs-ref-tag">+Posición / Efecto</span>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.PrepararDesc"}}</p>
+      </div>
+
+      <div class="bs-special-card">
+        <div class="bs-special-head">
+          <h4>{{localize "BLOODSTONE.SpecialActions.Proteger"}}</h4>
+          <span class="bs-ref-tag">Intervenir</span>
+        </div>
+        <p>{{localize "BLOODSTONE.SpecialActions.ProtegerDesc"}}</p>
+      </div>
+    </div>
+  </div>
+</section>

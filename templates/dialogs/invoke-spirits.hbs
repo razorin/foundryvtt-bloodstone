@@ -1,0 +1,25 @@
+<form class="bs-dialog-form">
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">Invocar Espíritus</div>
+    <div class="bs-dialog-banner-sub">Haz una pregunta de la lista por cada punto de Lucidez que gastes.</div>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-esp-lucidez">Puntos de Lucidez a gastar</label>
+    <select id="bs-esp-lucidez" name="lucidez">
+      {{#each lucidezOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-spirit-questions">
+    <p class="bs-spirit-title">Preguntas posibles (selecciona las que desees enviar al chat):</p>
+    {{#each preguntas}}
+    <label class="bs-check-row">
+      <input type="checkbox" name="pregunta" value="{{this}}" />
+      <span>{{this}}</span>
+    </label>
+    {{/each}}
+  </div>
+</form>

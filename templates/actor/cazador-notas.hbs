@@ -1,0 +1,30 @@
+<section class="tab bs-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="notas">
+  <blockquote class="bs-oath-card">
+    <div class="bs-oath-title">{{localize "BLOODSTONE.Notes.JuramentoTitle"}}</div>
+    <p>«{{localize "BLOODSTONE.Notes.JuramentoText"}}»</p>
+  </blockquote>
+
+  <div class="bs-notes-grid">
+    <div class="bs-panel-card bs-editor-panel">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-scroll"></i> {{localize "BLOODSTONE.Notes.Notas"}}</h3>
+      </div>
+      <div class="bs-editor-wrap">
+        <prose-mirror name="system.notas" value="{{system.notas}}" document-uuid="{{actor.uuid}}" toggled compact>
+          {{{enrichedNotas}}}
+        </prose-mirror>
+      </div>
+    </div>
+
+    <div class="bs-panel-card bs-editor-panel">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-user-secret"></i> {{localize "BLOODSTONE.Notes.Biografia"}}</h3>
+      </div>
+      <div class="bs-editor-wrap">
+        <prose-mirror name="system.biografia" value="{{system.biografia}}" document-uuid="{{actor.uuid}}" toggled compact>
+          {{{enrichedBiografia}}}
+        </prose-mirror>
+      </div>
+    </div>
+  </div>
+</section>

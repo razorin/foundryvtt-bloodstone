@@ -1,0 +1,237 @@
+{
+  "TYPES": {
+    "Actor": {
+      "cazador": "Hunter"
+    },
+    "Item": {
+      "origen": "Origin",
+      "recuerdo": "Memory",
+      "atuendo": "Attire",
+      "armaTruco": "Trick Weapon",
+      "armaFuego": "Firearm",
+      "objeto": "Item"
+    }
+  },
+  "BLOODSTONE": {
+    "SystemTitle": "Bloodstone",
+    "Sheet": {
+      "Cazador": "Hunter Sheet",
+      "Item": "Bloodstone Item",
+      "Tabs": {
+        "Caceria": "The Hunt",
+        "Inventario": "Inventory",
+        "Acciones": "Actions & Workshop",
+        "Notas": "Notes"
+      }
+    },
+    "Resources": {
+      "Sangre": "Blood",
+      "SangreHint": "Mark when taking damage or imbuing your weapon. Recover 2 with a Blood Vial. At 0, you die.",
+      "Aguante": "Stamina",
+      "AguanteHint": "Spend to push, resist, or swing your trick weapon. Refreshes after every action consequence.",
+      "Lucidez": "Insight",
+      "LucidezHint": "Gain by exploring Heliwyr's eldritch oddities. Spend to summon spirits or at the Workshop Altar.",
+      "ReponerAguante": "Refresh Stamina",
+      "Resistir": "Resist",
+      "Muerto": "FALLEN HUNTER"
+    },
+    "Attributes": {
+      "Title": "Attributes",
+      "Destreza": "Prowess",
+      "DestrezaDesc": "Combat, athletics, physical endurance, and strength.",
+      "Ingenio": "Wits",
+      "IngenioDesc": "Perception, reflexes, intellect, and the arcane.",
+      "Voluntad": "Will",
+      "VoluntadDesc": "Willpower, resolve, charisma, and persuasion.",
+      "TirarAccion": "Action Roll",
+      "Base": "Base",
+      "Mejora": "Bonus"
+    },
+    "Slots": {
+      "Origen": "Origin",
+      "Recuerdo": "Memory",
+      "Atuendo": "Attire",
+      "ArmaTruco": "Trick Weapon",
+      "ArmaFuego": "Firearm",
+      "Vacio": "Drag from Compendiums",
+      "SinOrigen": "No Origin — drag an Origin here",
+      "SinRecuerdo": "No Memory — drag a Memory here",
+      "SinAtuendo": "No Attire equipped — drag an Attire here",
+      "SinArmaTruco": "No Trick Weapon — drag a Trick Weapon here",
+      "SinArmaFuego": "No Firearm — drag a Firearm here"
+    },
+    "Combat": {
+      "FormaBase": "Base Form",
+      "FormaAlternativa": "Alt Form",
+      "CosteAguante": "Stamina",
+      "ImbuirSangre": "Imbue with Blood",
+      "ImbuirSangreDesc": "+1d per Blood point spent",
+      "Bloquear": "Block",
+      "Aturdir": "Stun",
+      "Recargar": "Reload",
+      "Balas": "Bullets",
+      "ArmaduraComun": "Common Armor",
+      "ArmaduraEspecial": "Special Armor",
+      "UsarArmaduraComun": "Use Common Armor",
+      "UsarArmaduraEspecial": "Use Special Ability"
+    },
+    "Bandolera": {
+      "Title": "Bandolier",
+      "CargasTitle": "Mark to use",
+      "Cargas": "Available uses",
+      "Consumibles": "Consumables",
+      "Herramientas": "Always carried",
+      "Inventario": "Personal Inventory",
+      "CargarEquipoInicial": "Load starter kit",
+      "Usar": "Use",
+      "Equipar": "Equip",
+      "Equipado": "Equipped",
+      "Editar": "Edit",
+      "Eliminar": "Delete",
+      "Crear": "New Item",
+      "SinObjetos": "No items in this section.",
+      "Usos": "Uses"
+    },
+    "SpecialActions": {
+      "Title": "Special Actions",
+      "Ayudar": "Assist",
+      "AyudarDesc": "Spend 2 Stamina to give +1d to another hunter. You also share the consequences.",
+      "InvocarEspiritus": "Summon Spirits",
+      "InvocarEspiritusDesc": "Ring your spirit bell and spend Insight to ask one question per point.",
+      "Perseverar": "Push Yourself",
+      "PerseverarDesc": "Add +1d to an action roll per Stamina point spent.",
+      "Preparar": "Set Up",
+      "PrepararDesc": "Make an action roll to improve position or effect for another hunter's next roll.",
+      "Proteger": "Protect",
+      "ProtegerDesc": "Step in to suffer consequences in place of another hunter.",
+      "Resistir": "Resist",
+      "ResistirDesc": "Roll all remaining Stamina to avoid or reduce consequences. Critical restores +1 Blood. Refreshes Stamina."
+    },
+    "Taller": {
+      "Title": "The Workshop",
+      "Subtitle": "Dream journey via your Bloodstone (once per hunt, pick 2 actions).",
+      "Visitado": "Visited this hunt",
+      "AccionesRestantes": "Actions remaining",
+      "Reiniciar": "Reset Workshop",
+      "Rezar": "Pray at the First Hunter's Tomb",
+      "RezarDesc": "Roll your lowest attribute and restore Blood (1–3: +1, 4–5: +2, 6: +3, 6s: full).",
+      "Reparar": "Repair Gear",
+      "RepararDesc": "Restore all common armor slots.",
+      "Reponer": "Replenish Ammo",
+      "ReponerDesc": "Restore all bullets for your equipped firearm.",
+      "Altar": "Altar of Ancient Runes",
+      "AltarDesc": "Spend 4 Insight to permanently add +1 diamond to an attribute."
+    },
+    "Notes": {
+      "Title": "Hunter's Journal",
+      "Notas": "Hunt Notes",
+      "Biografia": "Background & Appearance",
+      "JuramentoTitle": "The Hunter's Oath",
+      "JuramentoText": "We were born wrapped in darkness, drenched in blood. Yet the light touched us and now our eyes are open. The hunt is our path, the hunt is our purpose."
+    },
+    "Rolls": {
+      "Lanzar": "Roll Dice",
+      "Cancelar": "Cancel",
+      "Atributo": "Attribute",
+      "AguanteExtra": "Extra Stamina (Push)",
+      "AguanteDisponible": "Available Stamina",
+      "CosteArma": "Weapon Cost",
+      "SangreImbuir": "Imbue with Blood (+1d/pt)",
+      "Situacion": "Position",
+      "Efecto": "Effect",
+      "Modificador": "Modifier",
+      "Ayuda": "Ally Assist (+1d)",
+      "UsarArmaduraEspecial": "Spend Special Armor (+1d)",
+      "BalasAGastar": "Bullets to spend",
+      "BalasPlata": "Silver Bullets (Bandolier uses)",
+      "SangreRecarga": "Blood to sacrifice",
+      "BonoOrigen": "Origin Bonus",
+      "Objetivo": "Target",
+      "DadosTotales": "Dice Pool",
+      "ModoCero": "0 dice or less: roll 2d6 and keep lowest",
+      "Situaciones": {
+        "controlada": "Controlled",
+        "arriesgada": "Risky",
+        "desesperada": "Desperate"
+      },
+      "Efectos": {
+        "nulo": "Zero",
+        "limitado": "Limited",
+        "estandar": "Standard",
+        "excelente": "Great",
+        "extremo": "Extreme"
+      },
+      "Outcomes": {
+        "critical": "CRITICAL",
+        "success": "SUCCESS",
+        "partial_success": "PARTIAL SUCCESS",
+        "fail": "FAILURE",
+        "perfecto": "PERFECT",
+        "bien": "GOOD",
+        "casi": "ALMOST",
+        "mal": "BAD",
+        "fireSuccess": "SUCCESS",
+        "fireFail": "FAILURE"
+      }
+    },
+    "ItemFields": {
+      "HabilidadUnica": "Unique Ability",
+      "BonoRecarga": "Reload Bonus Dice",
+      "Destreza": "Base Prowess",
+      "Ingenio": "Base Wits",
+      "Voluntad": "Base Will",
+      "ArmaduraComun": "Common Armor",
+      "ArmaduraEspecial": "Special Armor",
+      "HabilidadEspecial": "Special Ability",
+      "BonoAtributo": "Auto-bonus (+1d when spending Special Armor)",
+      "Ninguno": "None",
+      "FormaBaseNombre": "Base Form Name",
+      "FormaAlternativaNombre": "Alt Form Name",
+      "CosteBase": "Stamina Cost (Base)",
+      "CosteAlternativa": "Stamina Cost (Alt)",
+      "RasgoEspecial": "Special Trait",
+      "PuedeImbuirSangre": "Can imbue with Blood",
+      "UmbralBloqueo": "Block Target (X+)",
+      "UmbralAturdir": "Stun Target (X+)",
+      "BalasActuales": "Current Bullets",
+      "BalasMax": "Max Bullets",
+      "CosteBloqueo": "Bullets per die (Block)",
+      "CosteAturdir": "Bullets per die (Stun)",
+      "Categoria": "Category",
+      "Categorias": {
+        "consumible": "Bandolier Consumable",
+        "herramienta": "Permanent Tool",
+        "inventario": "Inventory Item"
+      },
+      "UsaBandolera": "Consumes 1 shared Bandolier slot",
+      "EfectoAuto": "Use Automation",
+      "EfectosAuto": {
+        "ninguno": "Chat card only",
+        "vialSangre": "Blood Vial (restores +2 Blood)",
+        "balaPlata": "Silver Bullet (Reload resource)",
+        "campana": "Spirit Bell (opens Summon Spirits)",
+        "piedraSangre": "Bloodstone (opens The Workshop)"
+      },
+      "UsosActuales": "Current Uses",
+      "UsosMax": "Max Uses (0 = unlimited)",
+      "Cantidad": "Quantity",
+      "Descripcion": "Description & Rules"
+    },
+    "Notifications": {
+      "SinAguante": "Not enough Stamina available for this action.",
+      "SinBalas": "Not enough bullets loaded in your firearm.",
+      "SinRecursosRecarga": "You must spend at least one Silver Bullet or Blood point to reload.",
+      "SinCargasBandolera": "No shared Bandolier uses remaining.",
+      "SinLucidez": "Not enough Insight available.",
+      "SinArmaFuego": "No Firearm equipped.",
+      "SinAtuendo": "No Attire equipped.",
+      "SinUsos": "This item has no uses remaining.",
+      "EquipoInicialCargado": "Starter Bandolier kit loaded onto the Hunter sheet.",
+      "AguanteRepuesto": "Stamina restored to maximum.",
+      "ArmaduraReparada": "Common armor repaired in The Workshop.",
+      "BalasRepuestas": "Firearm bullets replenished in The Workshop.",
+      "AtributoMejorado": "The Altar of Ancient Runes strengthened your {atributo}.",
+      "CazadorMuerto": "{name} marked their last Blood drop and has fallen in the hunt!"
+    }
+  }
+}

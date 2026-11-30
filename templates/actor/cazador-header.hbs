@@ -1,0 +1,151 @@
+<header class="bs-hunter-header {{#if system.muerto}}is-fallen{{/if}}">
+  <div class="bs-header-top">
+    <div class="bs-portrait-frame">
+      <img
+        class="bs-portrait-img"
+        src="{{actor.img}}"
+        alt="{{actor.name}}"
+        data-action="onEditImage"
+        data-field="img"
+        data-tooltip="Cambiar retrato del Cazador"
+      />
+      {{#if system.muerto}}
+      <span class="bs-fallen-badge">{{localize "BLOODSTONE.Resources.Muerto"}}</span>
+      {{/if}}
+    </div>
+
+    <div class="bs-identity-col">
+      <div class="bs-name-row">
+        <input
+          class="bs-hunter-name"
+          name="name"
+          type="text"
+          value="{{actor.name}}"
+          placeholder="Nombre del Cazador"
+        />
+        <span class="bs-hunter-tag">CAZADOR DE HELIWYR</span>
+      </div>
+
+      <div class="bs-identity-slots">
+        <div class="bs-slot-pill {{#if origen}}has-item{{else}}is-empty{{/if}}">
+          <span class="bs-slot-label">{{localize "BLOODSTONE.Slots.Origen"}}</span>
+          {{#if origen}}
+          <div class="bs-slot-content">
+            <button type="button" class="bs-slot-name" data-action="openItem" data-item-id="{{origen.id}}">
+              <img src="{{origen.img}}" alt="{{origen.name}}" />
+              <span>{{origen.name}}</span>
+            </button>
+            {{#if origen.system.habilidadUnica}}
+            <span class="bs-slot-trait" data-tooltip="{{origen.system.habilidadUnica}}">{{origen.system.habilidadUnica}}</span>
+            {{/if}}
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{origen.id}}" data-tooltip="Quitar Origen">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          {{else}}
+          <span class="bs-slot-placeholder">{{localize "BLOODSTONE.Slots.SinOrigen"}}</span>
+          {{/if}}
+        </div>
+
+        <div class="bs-slot-pill {{#if recuerdo}}has-item{{else}}is-empty{{/if}}">
+          <span class="bs-slot-label">{{localize "BLOODSTONE.Slots.Recuerdo"}}</span>
+          {{#if recuerdo}}
+          <div class="bs-slot-content">
+            <button type="button" class="bs-slot-name" data-action="openItem" data-item-id="{{recuerdo.id}}">
+              <img src="{{recuerdo.img}}" alt="{{recuerdo.name}}" />
+              <span>{{recuerdo.name}}</span>
+            </button>
+            <span class="bs-slot-trait">
+              DES {{recuerdo.system.destreza}} · ING {{recuerdo.system.ingenio}} · VOL {{recuerdo.system.voluntad}}
+            </span>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{recuerdo.id}}" data-tooltip="Quitar Recuerdo">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          {{else}}
+          <span class="bs-slot-placeholder">{{localize "BLOODSTONE.Slots.SinRecuerdo"}}</span>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bs-vitals-bar">
+    <div class="bs-vital-card bs-vital-sangre">
+      <div class="bs-vital-head">
+        <span class="bs-vital-title" data-tooltip="{{localize 'BLOODSTONE.Resources.SangreHint'}}">
+          {{localize "BLOODSTONE.Resources.Sangre"}}
+        </span>
+        <span class="bs-vital-counter">{{system.sangre.value}} / {{system.sangre.max}}</span>
+      </div>
+      <div class="bs-pip-track">
+        {{#each sangrePips}}
+        <button
+          type="button"
+          class="bs-pip-btn"
+          data-action="setResourcePip"
+          data-resource="sangre"
+          data-index="{{index}}"
+          data-tooltip="Sangre: {{index}} (clic en la actual para bajar)"
+        >
+          {{bsPipIcon "blood" filled}}
+        </button>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="bs-vital-card bs-vital-aguante">
+      <div class="bs-vital-head">
+        <span class="bs-vital-title" data-tooltip="{{localize 'BLOODSTONE.Resources.AguanteHint'}}">
+          {{localize "BLOODSTONE.Resources.Aguante"}}
+        </span>
+        <div class="bs-vital-actions">
+          <button type="button" class="bs-mini-btn bs-mini-resist" data-action="rollResistance" data-tooltip="Tirar Resistencia con todo el Aguante disponible">
+            <i class="fas fa-shield-alt"></i> {{localize "BLOODSTONE.Resources.Resistir"}}
+          </button>
+          <button type="button" class="bs-mini-btn" data-action="restoreAguante" data-tooltip="{{localize 'BLOODSTONE.Resources.ReponerAguante'}}">
+            <i class="fas fa-sync-alt"></i>
+          </button>
+        </div>
+      </div>
+      <div class="bs-pip-track">
+        {{#each aguantePips}}
+        <button
+          type="button"
+          class="bs-pip-btn"
+          data-action="setResourcePip"
+          data-resource="aguante"
+          data-index="{{index}}"
+          data-tooltip="Aguante: {{index}}"
+        >
+          {{bsPipIcon "diamond" filled}}
+        </button>
+        {{/each}}
+        <span class="bs-vital-inline-num">{{system.aguante.value}}/{{system.aguante.max}}</span>
+      </div>
+    </div>
+
+    <div class="bs-vital-card bs-vital-lucidez">
+      <div class="bs-vital-head">
+        <span class="bs-vital-title" data-tooltip="{{localize 'BLOODSTONE.Resources.LucidezHint'}}">
+          {{localize "BLOODSTONE.Resources.Lucidez"}}
+        </span>
+        <span class="bs-vital-counter">{{system.lucidez.value}} / {{system.lucidez.max}}</span>
+      </div>
+      <div class="bs-pip-track">
+        {{#each lucidezPips}}
+        <button
+          type="button"
+          class="bs-pip-btn"
+          data-action="setResourcePip"
+          data-resource="lucidez"
+          data-index="{{index}}"
+          data-tooltip="Lucidez: {{index}}"
+        >
+          {{bsPipIcon "insight" filled}}
+        </button>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</header>

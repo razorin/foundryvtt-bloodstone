@@ -1,0 +1,177 @@
+{
+  "id": "bloodstone",
+  "title": "Bloodstone",
+  "description": "Sistema nativo para Foundry VTT v14 del juego de rol de acción y terror gótico Bloodstone (Forged in the Dark), creado por Matteo Sciutteri.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "razorin",
+      "url": "https://github.com/razorin",
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/razorin/foundryvtt-bloodstone",
+  "manifest": "https://github.com/razorin/foundryvtt-bloodstone/releases/latest/download/system.json",
+  "download": "https://github.com/razorin/foundryvtt-bloodstone/releases/latest/download/bloodstone.zip",
+  "bugs": "https://github.com/razorin/foundryvtt-bloodstone/issues",
+  "esmodules": [
+    "module/bloodstone.mjs"
+  ],
+  "styles": [
+    "styles/bloodstone.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "cazador": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "origen": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "recuerdo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "atuendo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armaTruco": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armaFuego": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "objeto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "origenes",
+      "label": "Orígenes",
+      "path": "packs/origenes",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "recuerdos",
+      "label": "Recuerdos",
+      "path": "packs/recuerdos",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "atuendos",
+      "label": "Atuendos",
+      "path": "packs/atuendos",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armas-con-truco",
+      "label": "Armas con Truco",
+      "path": "packs/armas-con-truco",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armas-de-fuego",
+      "label": "Armas de Fuego",
+      "path": "packs/armas-de-fuego",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bandolera",
+      "label": "Bandolera y Equipo",
+      "path": "packs/bandolera",
+      "type": "Item",
+      "system": "bloodstone",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Bloodstone — Catálogo del Cazador",
+      "sorting": "m",
+      "color": "#5c1118",
+      "packs": [
+        "origenes",
+        "recuerdos",
+        "atuendos",
+        "armas-con-truco",
+        "armas-de-fuego",
+        "bandolera"
+      ]
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": ["css", "hbs", "json"],
+      "paths": ["styles", "lang", "templates"]
+    }
+  },
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "sangre",
+  "secondaryTokenAttribute": "aguante",
+  "license": "CC-BY-NC-SA-4.0"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "BsTrkEspada00001",
+    "name": "Espada | Martillo",
+    "type": "armaTruco",
+    "img": "systems/bloodstone/assets/icons/arma-truco.svg",
+    "system": {
+      "equipado": false,
+      "formaBaseNombre": "Espada",
+      "formaAlternativaNombre": "Martillo",
+      "costeBase": 1,
+      "costeAlternativa": 2,
+      "rasgoEspecial": "+efecto contra no muertos",
+      "puedeImbuirSangre": true,
+      "descripcion": "<p>Hoja plateada de esgrima que se encaja en un bloque de piedra consagrada para formar un martillo demoledor. <strong>Rasgo especial:</strong> +efecto contra no muertos.</p>"
+    }
+  },
+  {
+    "_id": "BsTrkHacha000002",
+    "name": "Hacha | Gran hacha",
+    "type": "armaTruco",
+    "img": "systems/bloodstone/assets/icons/arma-truco.svg",
+    "system": {
+      "equipado": false,
+      "formaBaseNombre": "Hacha",
+      "formaAlternativaNombre": "Gran hacha",
+      "costeBase": 1,
+      "costeAlternativa": 2,
+      "rasgoEspecial": "Alcance superior",
+      "puedeImbuirSangre": true,
+      "descripcion": "<p>Hacha brutal de cazador cuyo astil se despliega en una alabarda de largo alcance. <strong>Rasgo especial:</strong> alcance superior.</p>"
+    }
+  },
+  {
+    "_id": "BsTrkMachet00003",
+    "name": "Machete | Lanza dentada",
+    "type": "armaTruco",
+    "img": "systems/bloodstone/assets/icons/arma-truco.svg",
+    "system": {
+      "equipado": false,
+      "formaBaseNombre": "Machete",
+      "formaAlternativaNombre": "Lanza dentada",
+      "costeBase": 1,
+      "costeAlternativa": 2,
+      "rasgoEspecial": "+efecto contra bestias",
+      "puedeImbuirSangre": true,
+      "descripcion": "<p>Cuchilla serrada articulada diseñada para desgarrar la carne de las abominaciones bestiales. <strong>Rasgo especial:</strong> +efecto contra bestias.</p>"
+    }
+  }
+]

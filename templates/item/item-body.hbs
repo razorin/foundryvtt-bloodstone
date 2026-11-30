@@ -1,0 +1,166 @@
+<section class="bs-item-body">
+  {{#if isOrigen}}
+  <div class="bs-item-form-grid">
+    <div class="bs-field bs-field-full">
+      <label>{{localize "BLOODSTONE.ItemFields.HabilidadUnica"}}</label>
+      <input type="text" name="system.habilidadUnica" value="{{system.habilidadUnica}}" placeholder="Ej: +1d cuando recargas" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.BonoRecarga"}}</label>
+      <input type="number" name="system.bonoRecarga" value="{{system.bonoRecarga}}" min="0" max="4" />
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if isRecuerdo}}
+  <div class="bs-item-form-grid bs-grid-3">
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.Destreza"}}</label>
+      <input type="number" name="system.destreza" value="{{system.destreza}}" min="0" max="4" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.Ingenio"}}</label>
+      <input type="number" name="system.ingenio" value="{{system.ingenio}}" min="0" max="4" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.Voluntad"}}</label>
+      <input type="number" name="system.voluntad" value="{{system.voluntad}}" min="0" max="4" />
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if isAtuendo}}
+  <div class="bs-item-form-grid">
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.ArmaduraComun"}} (actual)</label>
+      <input type="number" name="system.armaduraComun.value" value="{{system.armaduraComun.value}}" min="0" max="6" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.ArmaduraComun"}} (máx.)</label>
+      <input type="number" name="system.armaduraComun.max" value="{{system.armaduraComun.max}}" min="0" max="6" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.ArmaduraEspecial"}} (actual)</label>
+      <input type="number" name="system.armaduraEspecial.value" value="{{system.armaduraEspecial.value}}" min="0" max="3" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.ArmaduraEspecial"}} (máx.)</label>
+      <input type="number" name="system.armaduraEspecial.max" value="{{system.armaduraEspecial.max}}" min="0" max="3" />
+    </div>
+    <div class="bs-field bs-field-full">
+      <label>{{localize "BLOODSTONE.ItemFields.HabilidadEspecial"}}</label>
+      <input type="text" name="system.habilidadEspecial" value="{{system.habilidadEspecial}}" placeholder="Ej: +1d a tiradas de Voluntad" />
+    </div>
+    <div class="bs-field bs-field-full">
+      <label>{{localize "BLOODSTONE.ItemFields.BonoAtributo"}}</label>
+      <select name="system.bonoAtributo">
+        {{selectOptions bonoAtributoChoices selected=system.bonoAtributo}}
+      </select>
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if isArmaTruco}}
+  <div class="bs-item-form-grid">
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.FormaBaseNombre"}}</label>
+      <input type="text" name="system.formaBaseNombre" value="{{system.formaBaseNombre}}" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.CosteBase"}}</label>
+      <input type="number" name="system.costeBase" value="{{system.costeBase}}" min="0" max="3" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.FormaAlternativaNombre"}}</label>
+      <input type="text" name="system.formaAlternativaNombre" value="{{system.formaAlternativaNombre}}" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.CosteAlternativa"}}</label>
+      <input type="number" name="system.costeAlternativa" value="{{system.costeAlternativa}}" min="0" max="3" />
+    </div>
+    <div class="bs-field bs-field-full">
+      <label>{{localize "BLOODSTONE.ItemFields.RasgoEspecial"}}</label>
+      <input type="text" name="system.rasgoEspecial" value="{{system.rasgoEspecial}}" placeholder="Ej: +efecto contra bestias" />
+    </div>
+    <div class="bs-field bs-field-full">
+      <label class="bs-check-row">
+        <input type="checkbox" name="system.puedeImbuirSangre" {{checked system.puedeImbuirSangre}} />
+        <span>{{localize "BLOODSTONE.ItemFields.PuedeImbuirSangre"}}</span>
+      </label>
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if isArmaFuego}}
+  <div class="bs-item-form-grid">
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.UmbralBloqueo"}}</label>
+      <input type="number" name="system.bloqueo" value="{{system.bloqueo}}" min="2" max="6" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.UmbralAturdir"}}</label>
+      <input type="number" name="system.aturdir" value="{{system.aturdir}}" min="2" max="6" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.CosteBloqueo"}}</label>
+      <input type="number" name="system.costeBloqueo" value="{{system.costeBloqueo}}" min="1" max="4" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.CosteAturdir"}}</label>
+      <input type="number" name="system.costeAturdir" value="{{system.costeAturdir}}" min="1" max="4" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.BalasActuales"}}</label>
+      <input type="number" name="system.balas.value" value="{{system.balas.value}}" min="0" max="12" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.BalasMax"}}</label>
+      <input type="number" name="system.balas.max" value="{{system.balas.max}}" min="1" max="12" />
+    </div>
+  </div>
+  {{/if}}
+
+  {{#if isObjeto}}
+  <div class="bs-item-form-grid">
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.Categoria"}}</label>
+      <select name="system.categoria">
+        {{selectOptions categoriaChoices selected=system.categoria}}
+      </select>
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.Cantidad"}}</label>
+      <input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0" max="999" />
+    </div>
+    <div class="bs-field bs-field-full">
+      <label>{{localize "BLOODSTONE.ItemFields.EfectoAuto"}}</label>
+      <select name="system.efectoAuto">
+        {{selectOptions efectoAutoChoices selected=system.efectoAuto}}
+      </select>
+    </div>
+    <div class="bs-field bs-field-full">
+      <label class="bs-check-row">
+        <input type="checkbox" name="system.usaBandolera" {{checked system.usaBandolera}} />
+        <span>{{localize "BLOODSTONE.ItemFields.UsaBandolera"}}</span>
+      </label>
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.UsosActuales"}}</label>
+      <input type="number" name="system.usos.value" value="{{system.usos.value}}" min="0" max="99" />
+    </div>
+    <div class="bs-field">
+      <label>{{localize "BLOODSTONE.ItemFields.UsosMax"}}</label>
+      <input type="number" name="system.usos.max" value="{{system.usos.max}}" min="0" max="99" />
+    </div>
+  </div>
+  {{/if}}
+
+  <div class="bs-item-desc-block">
+    <label>{{localize "BLOODSTONE.ItemFields.Descripcion"}}</label>
+    <div class="bs-editor-wrap">
+      <prose-mirror name="system.descripcion" value="{{system.descripcion}}" document-uuid="{{item.uuid}}" toggled compact>
+        {{{enrichedDescripcion}}}
+      </prose-mirror>
+    </div>
+  </div>
+</section>

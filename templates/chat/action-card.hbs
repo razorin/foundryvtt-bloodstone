@@ -1,0 +1,24 @@
+<div class="bs-chat-card bs-chat-action">
+  <header class="bs-chat-header">
+    <h3 class="bs-chat-title">{{title}}</h3>
+    {{#if badge}}<div class="bs-chat-subtitle">{{badge}}</div>{{/if}}
+  </header>
+
+  {{#if cost}}
+  <div class="bs-chat-meta">
+    <span class="bs-meta-pill bs-meta-cost">{{cost}}</span>
+  </div>
+  {{/if}}
+
+  {{#if body}}
+  <div class="bs-chat-message">{{{body}}}</div>
+  {{/if}}
+
+  {{#if list}}
+  <ul class="bs-chat-list">
+    {{#each list}}
+    <li>{{this}}</li>
+    {{/each}}
+  </ul>
+  {{/if}}
+</div>

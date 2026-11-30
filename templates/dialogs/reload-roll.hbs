@@ -1,0 +1,42 @@
+<form class="bs-dialog-form">
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">Recargar — {{weaponName}}</div>
+    <div class="bs-dialog-banner-sub">Munición actual: <strong>{{balasActuales}} / {{balasMax}}</strong> · Recuperas tantas balas como el dado más alto.</div>
+    {{#if bonoOrigen}}
+    <div class="bs-dialog-banner-trait"><i class="fas fa-crown"></i> {{origenNombre}}: <strong>+{{bonoOrigen}}d automático</strong> al recargar</div>
+    {{/if}}
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-rel-plata">{{localize "BLOODSTONE.Rolls.BalasPlata"}}</label>
+    <select id="bs-rel-plata" name="balasPlata">
+      {{#each bandoleraOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-rel-sangre">{{localize "BLOODSTONE.Rolls.SangreRecarga"}}</label>
+    <select id="bs-rel-sangre" name="sangre">
+      {{#each sangreOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-rel-mod">{{localize "BLOODSTONE.Rolls.Modificador"}}</label>
+    <select id="bs-rel-mod" name="modificador">
+      {{#each modificadorOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-pool-preview">
+    <span class="bs-pool-label">{{localize "BLOODSTONE.Rolls.DadosTotales"}}:</span>
+    <strong class="bs-pool-value" data-pool-total>1d6</strong>
+    <span class="bs-pool-zero" data-pool-zero hidden>{{localize "BLOODSTONE.Rolls.ModoCero"}}</span>
+  </div>
+</form>

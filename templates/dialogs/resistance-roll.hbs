@@ -1,0 +1,31 @@
+<form class="bs-dialog-form">
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">{{localize "BLOODSTONE.Resources.Resistir"}}</div>
+    <div class="bs-dialog-banner-sub">
+      Lanzas todo tu Aguante disponible: <strong>{{aguanteDisponible}}d6</strong> (de {{aguanteMax}} máx.)
+    </div>
+    <div class="bs-dialog-banner-trait">Con <strong>6s (Perfecto)</strong> evitas la consecuencia y recuperas +1 Sangre.</div>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-res-mod">{{localize "BLOODSTONE.Rolls.Modificador"}}</label>
+    <select id="bs-res-mod" name="modificador">
+      {{#each modificadorOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-checks">
+    <label class="bs-check-row">
+      <input type="checkbox" name="reponerAguante" checked />
+      <span>Reponer todo el Aguante ({{aguanteMax}}/{{aguanteMax}}) tras resistir</span>
+    </label>
+  </div>
+
+  <div class="bs-pool-preview">
+    <span class="bs-pool-label">{{localize "BLOODSTONE.Rolls.DadosTotales"}}:</span>
+    <strong class="bs-pool-value" data-pool-total>{{aguanteDisponible}}d6</strong>
+    <span class="bs-pool-zero" data-pool-zero hidden>{{localize "BLOODSTONE.Rolls.ModoCero"}}</span>
+  </div>
+</form>

@@ -1,0 +1,193 @@
+<section class="tab bs-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="inventario">
+  <div class="bs-inv-toolbar">
+    <div class="bs-inv-toolbar-info">
+      <strong>Arsenal y Pertenencias</strong> — Arrastra objetos desde los Compendios para equipar o ampliar tu repertorio.
+    </div>
+    <div class="bs-inv-toolbar-btns">
+      <button type="button" class="bs-mini-btn" data-action="loadStarterKit">
+        <i class="fas fa-box-open"></i> {{localize "BLOODSTONE.Bandolera.CargarEquipoInicial"}}
+      </button>
+      <button type="button" class="bs-mini-btn bs-mini-resist" data-action="createObjeto" data-categoria="inventario">
+        <i class="fas fa-plus"></i> {{localize "BLOODSTONE.Bandolera.Crear"}}
+      </button>
+    </div>
+  </div>
+
+  {{!-- ARSENAL EQUIPO --}}
+  <div class="bs-inv-grid">
+    {{!-- Armas con Truco --}}
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-khanda"></i> Armas con Truco</h3>
+      </div>
+      <ul class="bs-item-list">
+        {{#each armasTruco}}
+        <li class="bs-item-row {{#if system.equipado}}is-equipped{{/if}}">
+          <img src="{{img}}" alt="{{name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{id}}">{{name}}</button>
+            <span class="bs-item-meta">{{system.formaBaseNombre}} ({{system.costeBase}}) / {{system.formaAlternativaNombre}} ({{system.costeAlternativa}}){{#if system.rasgoEspecial}} · {{system.rasgoEspecial}}{{/if}}</span>
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-equip-pill {{#if system.equipado}}active{{/if}}" data-action="equipItem" data-item-id="{{id}}">
+              {{#if system.equipado}}{{localize "BLOODSTONE.Bandolera.Equipado"}}{{else}}{{localize "BLOODSTONE.Bandolera.Equipar"}}{{/if}}
+            </button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{else}}
+        <li class="bs-muted-row">{{localize "BLOODSTONE.Bandolera.SinObjetos"}}</li>
+        {{/each}}
+      </ul>
+    </div>
+
+    {{!-- Armas de Fuego --}}
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-crosshairs"></i> Armas de Fuego</h3>
+      </div>
+      <ul class="bs-item-list">
+        {{#each armasFuego}}
+        <li class="bs-item-row {{#if system.equipado}}is-equipped{{/if}}">
+          <img src="{{img}}" alt="{{name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{id}}">{{name}}</button>
+            <span class="bs-item-meta">Bloqueo {{system.bloqueo}}+ · Aturdir {{system.aturdir}}+ · Balas {{system.balas.value}}/{{system.balas.max}}</span>
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-equip-pill {{#if system.equipado}}active{{/if}}" data-action="equipItem" data-item-id="{{id}}">
+              {{#if system.equipado}}{{localize "BLOODSTONE.Bandolera.Equipado"}}{{else}}{{localize "BLOODSTONE.Bandolera.Equipar"}}{{/if}}
+            </button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{else}}
+        <li class="bs-muted-row">{{localize "BLOODSTONE.Bandolera.SinObjetos"}}</li>
+        {{/each}}
+      </ul>
+    </div>
+
+    {{!-- Atuendos --}}
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-shield-alt"></i> Atuendos</h3>
+      </div>
+      <ul class="bs-item-list">
+        {{#each atuendos}}
+        <li class="bs-item-row {{#if system.equipado}}is-equipped{{/if}}">
+          <img src="{{img}}" alt="{{name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{id}}">{{name}}</button>
+            <span class="bs-item-meta">Armadura {{system.armaduraComun.value}}/{{system.armaduraComun.max}} · Especial {{system.armaduraEspecial.value}}/{{system.armaduraEspecial.max}}{{#if system.habilidadEspecial}} · {{system.habilidadEspecial}}{{/if}}</span>
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-equip-pill {{#if system.equipado}}active{{/if}}" data-action="equipItem" data-item-id="{{id}}">
+              {{#if system.equipado}}{{localize "BLOODSTONE.Bandolera.Equipado"}}{{else}}{{localize "BLOODSTONE.Bandolera.Equipar"}}{{/if}}
+            </button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{else}}
+        <li class="bs-muted-row">{{localize "BLOODSTONE.Bandolera.SinObjetos"}}</li>
+        {{/each}}
+      </ul>
+    </div>
+
+    {{!-- Inventario Personal --}}
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-backpack"></i> {{localize "BLOODSTONE.Bandolera.Inventario"}}</h3>
+        <button type="button" class="bs-icon-btn" data-action="createObjeto" data-categoria="inventario" data-tooltip="Añadir objeto al inventario">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <ul class="bs-item-list">
+        {{#each inventario}}
+        <li class="bs-item-row">
+          <img src="{{item.img}}" alt="{{item.name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{item.id}}">
+              {{item.name}} {{#if (gt item.system.cantidad 1)}}(x{{item.system.cantidad}}){{/if}}
+            </button>
+            {{#if hasUses}}
+            <div class="bs-pip-track bs-pip-small">
+              {{#each usosPips}}
+              <button
+                type="button"
+                class="bs-pip-btn"
+                data-action="setItemPip"
+                data-item-id="{{../item.id}}"
+                data-field="usos.value"
+                data-max-field="usos.max"
+                data-index="{{index}}"
+              >
+                {{bsPipIcon "diamond" filled}}
+              </button>
+              {{/each}}
+              <span class="bs-item-meta">{{item.system.usos.value}}/{{item.system.usos.max}} usos</span>
+            </div>
+            {{/if}}
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-mini-btn" data-action="useObject" data-item-id="{{item.id}}">{{localize "BLOODSTONE.Bandolera.Usar"}}</button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{item.id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{else}}
+        <li class="bs-muted-row">{{localize "BLOODSTONE.Bandolera.SinObjetos"}}</li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+
+  {{!-- BANDOLERA DETALLADA --}}
+  <div class="bs-inv-grid bs-inv-grid-bandolera">
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-vial"></i> {{localize "BLOODSTONE.Bandolera.Consumibles"}} ({{system.bandolera.value}}/{{system.bandolera.max}} cargas)</h3>
+        <button type="button" class="bs-icon-btn" data-action="createObjeto" data-categoria="consumible" data-tooltip="Añadir consumible de Bandolera">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <ul class="bs-item-list">
+        {{#each consumibles}}
+        <li class="bs-item-row">
+          <img src="{{img}}" alt="{{name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{id}}">{{name}}</button>
+            <span class="bs-item-meta">{{#if system.usaBandolera}}Usa 1 carga de Bandolera{{else}}Sin coste de Bandolera{{/if}}</span>
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-mini-btn" data-action="useObject" data-item-id="{{id}}">{{localize "BLOODSTONE.Bandolera.Usar"}}</button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+
+    <div class="bs-panel-card">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-tools"></i> {{localize "BLOODSTONE.Bandolera.Herramientas"}}</h3>
+        <button type="button" class="bs-icon-btn" data-action="createObjeto" data-categoria="herramienta" data-tooltip="Añadir herramienta permanente">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+      <ul class="bs-item-list">
+        {{#each herramientas}}
+        <li class="bs-item-row">
+          <img src="{{img}}" alt="{{name}}" />
+          <div class="bs-item-info">
+            <button type="button" class="bs-item-link" data-action="openItem" data-item-id="{{id}}">{{name}}</button>
+            <span class="bs-item-meta">Equipo permanente de cazador</span>
+          </div>
+          <div class="bs-item-controls">
+            <button type="button" class="bs-mini-btn" data-action="useObject" data-item-id="{{id}}">{{localize "BLOODSTONE.Bandolera.Usar"}}</button>
+            <button type="button" class="bs-icon-btn bs-danger-icon" data-action="deleteItem" data-item-id="{{id}}" data-tooltip="Eliminar"><i class="fas fa-trash"></i></button>
+          </div>
+        </li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+</section>

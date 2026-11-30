@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "BsRecCallej00001",
+    "name": "Una pelea en un callejón",
+    "type": "recuerdo",
+    "img": "systems/bloodstone/assets/icons/recuerdo.svg",
+    "system": {
+      "destreza": 3,
+      "ingenio": 1,
+      "voluntad": 2,
+      "descripcion": "<p>Una pelea en un callejón, con tus nudillos manchados de sangre y el cuero de las correas golpeándote en la espalda.</p><p><strong>Atributos base:</strong> 3 Destreza, 1 Ingenio, 2 Voluntad.</p>"
+    }
+  },
+  {
+    "_id": "BsRecNinaPeq0002",
+    "name": "Una niña pequeña",
+    "type": "recuerdo",
+    "img": "systems/bloodstone/assets/icons/recuerdo.svg",
+    "system": {
+      "destreza": 2,
+      "ingenio": 1,
+      "voluntad": 3,
+      "descripcion": "<p>Una niña pequeña, más baja que tú, con la cara cubierta de hollín y rodeada de chicos mayores. Tus gritos les hacen huir. Una navaja penetrando tu costado, patadas en tu cara.</p><p><strong>Atributos base:</strong> 2 Destreza, 1 Ingenio, 3 Voluntad.</p>"
+    }
+  },
+  {
+    "_id": "BsRecLugarPr0003",
+    "name": "Un lugar prohibido",
+    "type": "recuerdo",
+    "img": "systems/bloodstone/assets/icons/recuerdo.svg",
+    "system": {
+      "destreza": 1,
+      "ingenio": 2,
+      "voluntad": 3,
+      "descripcion": "<p>Un lugar prohibido. Velas en el suelo. El gorgoteo de un ser que yace en la oscuridad. Los lamentos a tu espalda y el sonido de huesos frágiles siendo devorados.</p><p><strong>Atributos base:</strong> 1 Destreza, 2 Ingenio, 3 Voluntad.</p>"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+<form class="bs-dialog-form">
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">{{weaponName}} — {{actionLabel}}</div>
+    <div class="bs-dialog-banner-sub">Objetivo: <strong>{{target}}</strong> · Coste: {{costPerDie}} {{#if (eq costPerDie 1)}}bala{{else}}balas{{/if}} por dado</div>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-fire-balas">{{localize "BLOODSTONE.Rolls.BalasAGastar"}}</label>
+    <select id="bs-fire-balas" name="balas">
+      {{#each balasOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-fire-mod">{{localize "BLOODSTONE.Rolls.Modificador"}}</label>
+    <select id="bs-fire-mod" name="modificador">
+      {{#each modificadorOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+
+  <div class="bs-pool-preview">
+    <span class="bs-pool-label">{{localize "BLOODSTONE.Rolls.DadosTotales"}}:</span>
+    <strong class="bs-pool-value" data-pool-total>1d6</strong>
+    <span class="bs-pool-zero" data-pool-zero hidden>{{localize "BLOODSTONE.Rolls.ModoCero"}}</span>
+  </div>
+</form>

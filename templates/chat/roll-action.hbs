@@ -1,0 +1,36 @@
+<div class="bs-chat-card bs-chat-roll">
+  <header class="bs-chat-header">
+    <h3 class="bs-chat-title">{{title}}</h3>
+    {{#if subtitle}}<div class="bs-chat-subtitle">{{subtitle}}</div>{{/if}}
+  </header>
+
+  <div class="bs-chat-outcome bs-outcome-{{outcomeClass}}">
+    <span>{{outcomeTitle}}</span>
+  </div>
+
+  <div class="bs-chat-meta">
+    <span class="bs-meta-pill"><strong>Situación:</strong> {{situacionLabel}}</span>
+    <span class="bs-meta-pill"><strong>Efecto:</strong> {{efectoLabel}}</span>
+  </div>
+
+  {{#if weaponTrait}}
+  <div class="bs-chat-trait"><i class="fas fa-sparkles"></i> {{weaponTrait}}</div>
+  {{/if}}
+
+  <div class="bs-chat-breakdown">
+    {{#each breakdown}}
+    <span class="bs-break-chip"><strong>{{value}}</strong> {{label}}</span>
+    {{/each}}
+    {{#if zeroMode}}
+    <span class="bs-break-chip bs-break-zero">0d: 2d6 (menor)</span>
+    {{/if}}
+  </div>
+
+  <p class="bs-chat-message">{{message}}</p>
+
+  <ol class="bs-chat-dice">
+    {{#each dice}}
+    <li class="bs-die bs-die-{{cssClass}}">{{value}}</li>
+    {{/each}}
+  </ol>
+</div>

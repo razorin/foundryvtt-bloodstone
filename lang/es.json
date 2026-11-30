@@ -1,0 +1,237 @@
+{
+  "TYPES": {
+    "Actor": {
+      "cazador": "Cazador"
+    },
+    "Item": {
+      "origen": "Origen",
+      "recuerdo": "Recuerdo",
+      "atuendo": "Atuendo",
+      "armaTruco": "Arma con Truco",
+      "armaFuego": "Arma de Fuego",
+      "objeto": "Objeto"
+    }
+  },
+  "BLOODSTONE": {
+    "SystemTitle": "Bloodstone",
+    "Sheet": {
+      "Cazador": "Hoja de Cazador",
+      "Item": "Objeto de Bloodstone",
+      "Tabs": {
+        "Caceria": "Cacería",
+        "Inventario": "Inventario",
+        "Acciones": "Acciones y Taller",
+        "Notas": "Notas"
+      }
+    },
+    "Resources": {
+      "Sangre": "Sangre",
+      "SangreHint": "Táchala cuando sufras daño o imbúyas tu arma. Recupera 2 puntos con un vial de sangre. Al llegar a 0, mueres.",
+      "Aguante": "Aguante",
+      "AguanteHint": "Gástalo para perseverar, resistir o usar tu arma con truco. Se repone tras la consecuencia de cada acción.",
+      "Lucidez": "Lucidez",
+      "LucidezHint": "Gánala explorando los horrores de Heliwyr. Gástala para invocar espíritus o en el Altar del Taller.",
+      "ReponerAguante": "Reponer Aguante",
+      "Resistir": "Resistir",
+      "Muerto": "CAZADOR CAÍDO"
+    },
+    "Attributes": {
+      "Title": "Atributos",
+      "Destreza": "Destreza",
+      "DestrezaDesc": "Combatir, atletismo, aguante físico y fuerza.",
+      "Ingenio": "Ingenio",
+      "IngenioDesc": "Percepción, reflejos, inteligencia y lo arcano.",
+      "Voluntad": "Voluntad",
+      "VoluntadDesc": "Fuerza de voluntad, entereza, carisma y persuasión.",
+      "TirarAccion": "Tirada de Acción",
+      "Base": "Base",
+      "Mejora": "Mejora"
+    },
+    "Slots": {
+      "Origen": "Origen",
+      "Recuerdo": "Recuerdo",
+      "Atuendo": "Atuendo",
+      "ArmaTruco": "Arma con Truco",
+      "ArmaFuego": "Arma de Fuego",
+      "Vacio": "Arrastra desde Compendios",
+      "SinOrigen": "Sin origen asignado — arrastra un Origen aquí",
+      "SinRecuerdo": "Sin recuerdo — arrastra un Recuerdo aquí",
+      "SinAtuendo": "Sin atuendo equipado — arrastra un Atuendo aquí",
+      "SinArmaTruco": "Sin arma con truco — arrastra un Arma con Truco aquí",
+      "SinArmaFuego": "Sin arma de fuego — arrastra un Arma de Fuego aquí"
+    },
+    "Combat": {
+      "FormaBase": "Forma Base",
+      "FormaAlternativa": "Forma Alternativa",
+      "CosteAguante": "Aguante",
+      "ImbuirSangre": "Imbuir con Sangre",
+      "ImbuirSangreDesc": "+1d por cada punto de Sangre que gastes",
+      "Bloquear": "Bloquear",
+      "Aturdir": "Aturdir",
+      "Recargar": "Recargar",
+      "Balas": "Balas",
+      "ArmaduraComun": "Armadura Común",
+      "ArmaduraEspecial": "Armadura Especial",
+      "UsarArmaduraComun": "Tachar Armadura Común",
+      "UsarArmaduraEspecial": "Usar Habilidad Especial"
+    },
+    "Bandolera": {
+      "Title": "Bandolera",
+      "CargasTitle": "Tacha para usar",
+      "Cargas": "Cargas disponibles",
+      "Consumibles": "Consumibles",
+      "Herramientas": "Las tienes todas",
+      "Inventario": "Inventario Personal",
+      "CargarEquipoInicial": "Cargar equipo inicial",
+      "Usar": "Usar",
+      "Equipar": "Equipar",
+      "Equipado": "Equipado",
+      "Editar": "Editar",
+      "Eliminar": "Eliminar",
+      "Crear": "Nuevo objeto",
+      "SinObjetos": "No hay objetos en esta sección.",
+      "Usos": "Usos"
+    },
+    "SpecialActions": {
+      "Title": "Acciones Especiales",
+      "Ayudar": "Ayudar",
+      "AyudarDesc": "Gasta 2 puntos de Aguante para dar +1d a otro cazador. También te expones a las consecuencias. Solo un PJ puede ayudar por tirada.",
+      "InvocarEspiritus": "Invocar Espíritus",
+      "InvocarEspiritusDesc": "Tañes tu campana espiritual y gastas puntos de Lucidez para hacer una pregunta por punto a un espíritu de otro mundo.",
+      "Perseverar": "Perseverar",
+      "PerseverarDesc": "Durante una tirada de acción, añade +1d por cada punto de Aguante que gastes.",
+      "Preparar": "Preparar",
+      "PrepararDesc": "Haz una tirada de acción previa para mejorar la posición o el efecto de la siguiente tirada de otro cazador.",
+      "Proteger": "Proteger",
+      "ProtegerDesc": "Intervienes para proteger a otro cazador, sufriendo las consecuencias en su lugar.",
+      "Resistir": "Resistir",
+      "ResistirDesc": "Evitas o reduces consecuencias tirando todo tu Aguante disponible. Con 6s recuperas 1 Sangre. Repone todo el Aguante tras resistir."
+    },
+    "Taller": {
+      "Title": "El Taller",
+      "Subtitle": "Viaje onírico mediante tu Piedra de Sangre (una vez por cacería, elige 2 acciones).",
+      "Visitado": "Visitado en esta cacería",
+      "AccionesRestantes": "Acciones restantes",
+      "Reiniciar": "Reiniciar Taller",
+      "Rezar": "Rezar ante la Tumba del Primer Cazador",
+      "RezarDesc": "Tira tu atributo más bajo y recupera Sangre según el resultado más alto (1–3: +1, 4–5: +2, 6: +3, 6s: toda).",
+      "Reparar": "Reparar Equipo",
+      "RepararDesc": "Recuperas todas las casillas de armadura común utilizadas.",
+      "Reponer": "Reponer Recursos",
+      "ReponerDesc": "Recuperas todas las balas de tu arma de fuego equipada.",
+      "Altar": "Altar de las Runas Antiguas",
+      "AltarDesc": "Gasta 4 puntos de Lucidez para añadir un rombo permanente (+1) a un atributo."
+    },
+    "Notes": {
+      "Title": "Diario de la Cacería",
+      "Notas": "Notas de la Cacería",
+      "Biografia": "Trasfondo y Apariencia",
+      "JuramentoTitle": "El Juramento de los Cazadores",
+      "JuramentoText": "Nacimos envueltos en oscuridad, cubiertos de sangre. Pero la luz nos tocó y ahora nuestros ojos están abiertos. La cacería es nuestro camino, la cacería es nuestro propósito."
+    },
+    "Rolls": {
+      "Lanzar": "Lanzar Dados",
+      "Cancelar": "Cancelar",
+      "Atributo": "Atributo",
+      "AguanteExtra": "Aguante extra (Perseverar)",
+      "AguanteDisponible": "Aguante disponible",
+      "CosteArma": "Coste del arma",
+      "SangreImbuir": "Imbuir con Sangre (+1d/pt)",
+      "Situacion": "Situación",
+      "Efecto": "Efecto",
+      "Modificador": "Modificador",
+      "Ayuda": "Ayuda de aliado (+1d)",
+      "UsarArmaduraEspecial": "Tachar Armadura Especial (+1d)",
+      "BalasAGastar": "Balas a gastar",
+      "BalasPlata": "Balas de plata (cargas de Bandolera)",
+      "SangreRecarga": "Sangre a sacrificar",
+      "BonoOrigen": "Bono de Origen",
+      "Objetivo": "Objetivo",
+      "DadosTotales": "Reserva de dados",
+      "ModoCero": "0 dados o menos: tira 2d6 y quédate el menor",
+      "Situaciones": {
+        "controlada": "Controlada",
+        "arriesgada": "Arriesgada",
+        "desesperada": "Desesperada"
+      },
+      "Efectos": {
+        "nulo": "Nulo",
+        "limitado": "Limitado",
+        "estandar": "Estándar",
+        "excelente": "Excelente",
+        "extremo": "Extremo"
+      },
+      "Outcomes": {
+        "critical": "CRÍTICO",
+        "success": "ÉXITO",
+        "partial_success": "ÉXITO PARCIAL",
+        "fail": "FALLO",
+        "perfecto": "PERFECTO",
+        "bien": "BIEN",
+        "casi": "CASI",
+        "mal": "MAL",
+        "fireSuccess": "ÉXITO",
+        "fireFail": "FALLO"
+      }
+    },
+    "ItemFields": {
+      "HabilidadUnica": "Habilidad Única",
+      "BonoRecarga": "Bono de dados al Recargar",
+      "Destreza": "Destreza base",
+      "Ingenio": "Ingenio base",
+      "Voluntad": "Voluntad base",
+      "ArmaduraComun": "Armadura Común",
+      "ArmaduraEspecial": "Armadura Especial",
+      "HabilidadEspecial": "Habilidad Especial",
+      "BonoAtributo": "Bono automático (+1d al gastar Armadura Especial)",
+      "Ninguno": "Ninguno",
+      "FormaBaseNombre": "Nombre Forma Base",
+      "FormaAlternativaNombre": "Nombre Forma Alternativa",
+      "CosteBase": "Coste Aguante (Base)",
+      "CosteAlternativa": "Coste Aguante (Alternativa)",
+      "RasgoEspecial": "Rasgo Especial",
+      "PuedeImbuirSangre": "Permite imbuir con Sangre",
+      "UmbralBloqueo": "Objetivo de Bloqueo (X+)",
+      "UmbralAturdir": "Objetivo de Aturdir (X+)",
+      "BalasActuales": "Balas actuales",
+      "BalasMax": "Capacidad máxima de balas",
+      "CosteBloqueo": "Balas por dado (Bloqueo)",
+      "CosteAturdir": "Balas por dado (Aturdir)",
+      "Categoria": "Categoría",
+      "Categorias": {
+        "consumible": "Consumible de Bandolera",
+        "herramienta": "Herramienta Permanente",
+        "inventario": "Objeto de Inventario"
+      },
+      "UsaBandolera": "Consume 1 carga compartida de Bandolera",
+      "EfectoAuto": "Automatización al usar",
+      "EfectosAuto": {
+        "ninguno": "Solo mostrar carta en chat",
+        "vialSangre": "Vial de sangre (recupera +2 Sangre)",
+        "balaPlata": "Bala de plata (munición para Recargar)",
+        "campana": "Campana espiritual (abre Invocar Espíritus)",
+        "piedraSangre": "Piedra de sangre (abre El Taller)"
+      },
+      "UsosActuales": "Usos actuales",
+      "UsosMax": "Usos máximos (0 = ilimitado / sin usos)",
+      "Cantidad": "Cantidad",
+      "Descripcion": "Descripción y Reglas"
+    },
+    "Notifications": {
+      "SinAguante": "No tienes suficiente Aguante disponible para esta acción.",
+      "SinBalas": "No tienes balas suficientes en tu arma de fuego.",
+      "SinRecursosRecarga": "Debes invertir al menos una Bala de plata o un punto de Sangre para recargar.",
+      "SinCargasBandolera": "No quedan cargas disponibles en tu Bandolera.",
+      "SinLucidez": "No tienes suficiente Lucidez disponible.",
+      "SinArmaFuego": "No tienes ningún Arma de Fuego equipada.",
+      "SinAtuendo": "No tienes ningún Atuendo equipado.",
+      "SinUsos": "A este objeto no le quedan usos disponibles.",
+      "EquipoInicialCargado": "Se ha cargado el equipo inicial de Bandolera en la ficha del Cazador.",
+      "AguanteRepuesto": "Aguante repuesto al máximo.",
+      "ArmaduraReparada": "Casillas de armadura común reparadas en El Taller.",
+      "BalasRepuestas": "Munición del arma de fuego repuesta al máximo en El Taller.",
+      "AtributoMejorado": "El Altar de las Runas Antiguas ha fortalecido tu {atributo}.",
+      "CazadorMuerto": "¡{name} ha tachado su última gota de Sangre y ha caído en la cacería!"
+    }
+  }
+}

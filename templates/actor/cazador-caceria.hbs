@@ -1,0 +1,323 @@
+<section class="tab bs-tab-panel {{tab.cssClass}}" data-group="primary" data-tab="caceria">
+  {{!-- ATRIBUTOS --}}
+  <div class="bs-section-block">
+    <div class="bs-section-heading">
+      <h2>{{localize "BLOODSTONE.Attributes.Title"}}</h2>
+      <span class="bs-section-hint">Haz clic en el nombre para tirar · Clic en los rombos para ajustar manualmente</span>
+    </div>
+
+    <div class="bs-attributes-grid">
+      {{#each atributos}}
+      <div class="bs-attr-card">
+        <button
+          type="button"
+          class="bs-attr-roll-btn"
+          data-action="rollAttribute"
+          data-attribute="{{key}}"
+          data-tooltip="Tirada de {{label}} (siempre podrás cambiar de atributo en el diálogo)"
+        >
+          <span class="bs-attr-name">{{label}}</span>
+          <span class="bs-attr-dice-badge"><i class="fas fa-dice-d6"></i> {{value}}d</span>
+        </button>
+        <p class="bs-attr-desc">{{desc}}</p>
+        <div class="bs-pip-track bs-pip-centered">
+          {{#each pips}}
+          <button
+            type="button"
+            class="bs-pip-btn"
+            data-action="setAttributePip"
+            data-attribute="{{../key}}"
+            data-index="{{index}}"
+            data-tooltip="{{../label}}: {{index}}"
+          >
+            {{bsPipIcon "diamond" filled}}
+          </button>
+          {{/each}}
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+
+  {{!-- ARSENAL ACTIVO: ARMA CON TRUCO & ARMA DE FUEGO --}}
+  <div class="bs-combat-grid">
+    {{!-- ARMA CON TRUCO --}}
+    <div class="bs-panel-card bs-weapon-panel" data-drop-equip="armaTruco">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-khanda"></i> {{localize "BLOODSTONE.Slots.ArmaTruco"}}</h3>
+        {{#if armaTruco}}
+        <button type="button" class="bs-icon-btn" data-action="openItem" data-item-id="{{armaTruco.id}}" data-tooltip="Editar Arma con Truco">
+          <i class="fas fa-edit"></i>
+        </button>
+        {{/if}}
+      </div>
+
+      {{#if armaTruco}}
+      <div class="bs-gear-title-row">
+        <img class="bs-gear-thumb" src="{{armaTruco.img}}" alt="{{armaTruco.name}}" />
+        <div class="bs-gear-title-info">
+          <div class="bs-gear-name">{{armaTruco.name}}</div>
+          {{#if armaTruco.system.rasgoEspecial}}
+          <div class="bs-gear-trait">{{armaTruco.system.rasgoEspecial}}</div>
+          {{/if}}
+        </div>
+      </div>
+
+      <div class="bs-weapon-actions">
+        <button
+          type="button"
+          class="bs-action-btn bs-btn-base"
+          data-action="rollWeapon"
+          data-item-id="{{armaTruco.id}}"
+          data-mode="base"
+        >
+          <span class="bs-btn-main">{{localize "BLOODSTONE.Combat.FormaBase"}}</span>
+          <span class="bs-btn-sub">{{armaTruco.system.formaBaseNombre}} · {{armaTruco.system.costeBase}} Aguante</span>
+        </button>
+
+        <button
+          type="button"
+          class="bs-action-btn bs-btn-alt"
+          data-action="rollWeapon"
+          data-item-id="{{armaTruco.id}}"
+          data-mode="alternativa"
+        >
+          <span class="bs-btn-main">{{localize "BLOODSTONE.Combat.FormaAlternativa"}}</span>
+          <span class="bs-btn-sub">{{armaTruco.system.formaAlternativaNombre}} · {{armaTruco.system.costeAlternativa}} Aguante (+efecto)</span>
+        </button>
+      </div>
+      {{#if armaTruco.system.puedeImbuirSangre}}
+      <div class="bs-panel-footnote"><i class="fas fa-tint"></i> {{localize "BLOODSTONE.Combat.ImbuirSangre"}}: {{localize "BLOODSTONE.Combat.ImbuirSangreDesc"}}</div>
+      {{/if}}
+      {{else}}
+      <div class="bs-empty-dropzone">
+        <i class="fas fa-khanda"></i>
+        <span>{{localize "BLOODSTONE.Slots.SinArmaTruco"}}</span>
+      </div>
+      {{/if}}
+    </div>
+
+    {{!-- ARMA DE FUEGO --}}
+    <div class="bs-panel-card bs-firearm-panel" data-drop-equip="armaFuego">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-crosshairs"></i> {{localize "BLOODSTONE.Slots.ArmaFuego"}}</h3>
+        {{#if armaFuego}}
+        <button type="button" class="bs-icon-btn" data-action="openItem" data-item-id="{{armaFuego.item.id}}" data-tooltip="Editar Arma de Fuego">
+          <i class="fas fa-edit"></i>
+        </button>
+        {{/if}}
+      </div>
+
+      {{#if armaFuego}}
+      <div class="bs-gear-title-row">
+        <img class="bs-gear-thumb" src="{{armaFuego.item.img}}" alt="{{armaFuego.item.name}}" />
+        <div class="bs-gear-title-info">
+          <div class="bs-gear-name">{{armaFuego.item.name}}</div>
+          <div class="bs-gear-trait">
+            Bloqueo: <strong>{{armaFuego.item.system.bloqueo}}+</strong> · Aturdir: <strong>{{armaFuego.item.system.aturdir}}+</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="bs-firearm-actions">
+        <button
+          type="button"
+          class="bs-action-btn"
+          data-action="rollFirearm"
+          data-item-id="{{armaFuego.item.id}}"
+          data-fire-action="bloquear"
+        >
+          <span class="bs-btn-main">{{localize "BLOODSTONE.Combat.Bloquear"}}</span>
+          <span class="bs-btn-sub">{{armaFuego.item.system.bloqueo}}+ ({{armaFuego.item.system.costeBloqueo}} bala/d)</span>
+        </button>
+
+        <button
+          type="button"
+          class="bs-action-btn"
+          data-action="rollFirearm"
+          data-item-id="{{armaFuego.item.id}}"
+          data-fire-action="aturdir"
+        >
+          <span class="bs-btn-main">{{localize "BLOODSTONE.Combat.Aturdir"}}</span>
+          <span class="bs-btn-sub">{{armaFuego.item.system.aturdir}}+ ({{armaFuego.item.system.costeAturdir}} balas/d)</span>
+        </button>
+
+        <button
+          type="button"
+          class="bs-action-btn bs-btn-reload"
+          data-action="rollReload"
+          data-item-id="{{armaFuego.item.id}}"
+        >
+          <span class="bs-btn-main">{{localize "BLOODSTONE.Combat.Recargar"}}</span>
+          <span class="bs-btn-sub">Plata / Sangre</span>
+        </button>
+      </div>
+
+      <div class="bs-ammo-strip">
+        <span class="bs-ammo-label">{{localize "BLOODSTONE.Combat.Balas"}} ({{armaFuego.item.system.balas.value}}/{{armaFuego.item.system.balas.max}})</span>
+        <div class="bs-pip-track">
+          {{#each armaFuego.balasPips}}
+          <button
+            type="button"
+            class="bs-pip-btn"
+            data-action="setItemPip"
+            data-item-id="{{../armaFuego.item.id}}"
+            data-field="balas.value"
+            data-max-field="balas.max"
+            data-index="{{index}}"
+            data-tooltip="Balas: {{index}}"
+          >
+            {{bsPipIcon "bullet" filled}}
+          </button>
+          {{/each}}
+        </div>
+      </div>
+      {{else}}
+      <div class="bs-empty-dropzone">
+        <i class="fas fa-crosshairs"></i>
+        <span>{{localize "BLOODSTONE.Slots.SinArmaFuego"}}</span>
+      </div>
+      {{/if}}
+    </div>
+  </div>
+
+  {{!-- ATUENDO & BANDOLERA RÁPIDA --}}
+  <div class="bs-lower-grid">
+    {{!-- ATUENDO --}}
+    <div class="bs-panel-card bs-armor-panel" data-drop-equip="atuendo">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-shield-alt"></i> {{localize "BLOODSTONE.Slots.Atuendo"}}</h3>
+        {{#if atuendo}}
+        <button type="button" class="bs-icon-btn" data-action="openItem" data-item-id="{{atuendo.item.id}}" data-tooltip="Editar Atuendo">
+          <i class="fas fa-edit"></i>
+        </button>
+        {{/if}}
+      </div>
+
+      {{#if atuendo}}
+      <div class="bs-gear-title-row">
+        <img class="bs-gear-thumb" src="{{atuendo.item.img}}" alt="{{atuendo.item.name}}" />
+        <div class="bs-gear-title-info">
+          <div class="bs-gear-name">{{atuendo.item.name}}</div>
+          {{#if atuendo.item.system.habilidadEspecial}}
+          <div class="bs-gear-trait">{{atuendo.item.system.habilidadEspecial}}</div>
+          {{/if}}
+        </div>
+      </div>
+
+      <div class="bs-armor-tracks">
+        <div class="bs-armor-group">
+          <span class="bs-armor-label">{{localize "BLOODSTONE.Combat.ArmaduraComun"}}</span>
+          <div class="bs-pip-track">
+            {{#each atuendo.comunPips}}
+            <button
+              type="button"
+              class="bs-pip-btn"
+              data-action="setItemPip"
+              data-item-id="{{../atuendo.item.id}}"
+              data-field="armaduraComun.value"
+              data-max-field="armaduraComun.max"
+              data-index="{{index}}"
+              data-tooltip="Armadura común: {{index}}"
+            >
+              {{bsPipIcon "shield" filled}}
+            </button>
+            {{/each}}
+          </div>
+          <button type="button" class="bs-mini-btn" data-action="useCommonArmor" data-item-id="{{atuendo.item.id}}">
+            Tachar
+          </button>
+        </div>
+
+        <div class="bs-armor-group">
+          <span class="bs-armor-label">{{localize "BLOODSTONE.Combat.ArmaduraEspecial"}}</span>
+          <div class="bs-pip-track">
+            {{#each atuendo.especialPips}}
+            <button
+              type="button"
+              class="bs-pip-btn"
+              data-action="setItemPip"
+              data-item-id="{{../atuendo.item.id}}"
+              data-field="armaduraEspecial.value"
+              data-max-field="armaduraEspecial.max"
+              data-index="{{index}}"
+              data-tooltip="Armadura especial: {{index}}"
+            >
+              {{bsPipIcon "hex" filled}}
+            </button>
+            {{/each}}
+          </div>
+          <button type="button" class="bs-mini-btn bs-mini-arcane" data-action="useSpecialArmor" data-item-id="{{atuendo.item.id}}">
+            Especial
+          </button>
+        </div>
+      </div>
+      {{else}}
+      <div class="bs-empty-dropzone">
+        <i class="fas fa-shield-alt"></i>
+        <span>{{localize "BLOODSTONE.Slots.SinAtuendo"}}</span>
+      </div>
+      {{/if}}
+    </div>
+
+    {{!-- BANDOLERA RÁPIDA --}}
+    <div class="bs-panel-card bs-bandolera-panel">
+      <div class="bs-panel-head">
+        <h3><i class="fas fa-flask"></i> {{localize "BLOODSTONE.Bandolera.Title"}}</h3>
+        <div class="bs-bandolera-pips-wrap">
+          <span class="bs-ammo-label">{{system.bandolera.value}}/{{system.bandolera.max}}</span>
+          <div class="bs-pip-track">
+            {{#each bandoleraPips}}
+            <button
+              type="button"
+              class="bs-pip-btn"
+              data-action="setResourcePip"
+              data-resource="bandolera"
+              data-index="{{index}}"
+              data-tooltip="Cargas de Bandolera: {{index}}"
+            >
+              {{bsPipIcon "pouch" filled}}
+            </button>
+            {{/each}}
+          </div>
+        </div>
+      </div>
+
+      <div class="bs-bandolera-cols">
+        <div class="bs-bandolera-col">
+          <div class="bs-subhead">{{localize "BLOODSTONE.Bandolera.CargasTitle"}}</div>
+          <ul class="bs-quick-list">
+            {{#each consumibles}}
+            <li>
+              <button type="button" class="bs-quick-item-btn" data-action="useObject" data-item-id="{{id}}" data-tooltip="Usar {{name}} (tacha 1 carga de Bandolera)">
+                <img src="{{img}}" alt="{{name}}" />
+                <span>{{name}}</span>
+                <i class="fas fa-bolt bs-use-icon"></i>
+              </button>
+            </li>
+            {{else}}
+            <li class="bs-muted">Sin consumibles</li>
+            {{/each}}
+          </ul>
+        </div>
+
+        <div class="bs-bandolera-col">
+          <div class="bs-subhead">{{localize "BLOODSTONE.Bandolera.Herramientas"}}</div>
+          <ul class="bs-quick-list">
+            {{#each herramientas}}
+            <li>
+              <button type="button" class="bs-quick-item-btn bs-tool-btn" data-action="useObject" data-item-id="{{id}}" data-tooltip="Usar {{name}}">
+                <img src="{{img}}" alt="{{name}}" />
+                <span>{{name}}</span>
+                <i class="fas fa-comment-alt bs-use-icon"></i>
+              </button>
+            </li>
+            {{else}}
+            <li class="bs-muted">Sin herramientas</li>
+            {{/each}}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

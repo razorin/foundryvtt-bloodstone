@@ -1,0 +1,16 @@
+<form class="bs-dialog-form">
+  <div class="bs-dialog-banner">
+    <div class="bs-dialog-banner-title">Tumba del Primer Cazador</div>
+    <div class="bs-dialog-banner-sub">Tiras tu atributo más bajo: <strong>{{lowestLabel}} ({{lowestValue}}d)</strong></div>
+    <div class="bs-dialog-banner-trait">1–3: +1 Sangre · 4–5: +2 Sangre · 6: +3 Sangre · 6s: toda la Sangre</div>
+  </div>
+
+  <div class="bs-form-row">
+    <label for="bs-pray-mod">{{localize "BLOODSTONE.Rolls.Modificador"}}</label>
+    <select id="bs-pray-mod" name="modificador">
+      {{#each modificadorOptions}}
+      <option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>
+      {{/each}}
+    </select>
+  </div>
+</form>

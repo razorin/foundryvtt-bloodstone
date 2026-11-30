@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "BsObjAntido00001",
+    "name": "Antídoto",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Neutraliza venenos, toxinas y miasmas corruptos de Heliwyr. Tacha una carga de Bandolera para usarlo.</p>"
+    }
+  },
+  {
+    "_id": "BsObjBalaPl00002",
+    "name": "Bala de plata",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/bala-plata.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "balaPlata",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Munición de plata bendecida empleada para recargar tu arma de fuego (tira 1d por cada carga de Bandolera invertida al recargar).</p>"
+    }
+  },
+  {
+    "_id": "BsObjBombaA00003",
+    "name": "Bomba de ácido",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Frasco corrosivo capaz de disolver armaduras, cerraduras o carne abominable. Tacha una carga de Bandolera para usarlo.</p>"
+    }
+  },
+  {
+    "_id": "BsObjBombaH00004",
+    "name": "Bomba de humo",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Nube espesa y asfixiante ideal para desorientar enemigos o cubrir una retirada. Tacha una carga de Bandolera para usarla.</p>"
+    }
+  },
+  {
+    "_id": "BsObjBombaI00005",
+    "name": "Bomba incendiaria",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Artefacto alquímico que estalla en llamas purificadoras, temido por las bestias de la noche. Tacha una carga de Bandolera para usarla.</p>"
+    }
+  },
+  {
+    "_id": "BsObjVialSa00006",
+    "name": "Vial de sangre",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/vial-sangre.svg",
+    "system": {
+      "categoria": "consumible",
+      "usaBandolera": true,
+      "efectoAuto": "vialSangre",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Sangre curativa destilada. Al usarlo tachas una carga de Bandolera y recuperas <strong>2 puntos de Sangre</strong>.</p>"
+    }
+  },
+  {
+    "_id": "BsObjCampan00007",
+    "name": "Campana espiritual",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/campana.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "campana",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Tañes tu campana espiritual para invocar a un espíritu de otro mundo y hacerle una pregunta por cada punto de Lucidez que gastes.</p>"
+    }
+  },
+  {
+    "_id": "BsObjEscala00008",
+    "name": "Equipo de escalada",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Cuerdas, garfios y pitones para ascender por tejados góticos, campanarios y muros desmoronados.</p>"
+    }
+  },
+  {
+    "_id": "BsObjArtesa00009",
+    "name": "Herramientas de artesano",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Ganzúas, tenazas, limas y útiles precisos para forzar mecanismos o reparar equipamiento.</p>"
+    }
+  },
+  {
+    "_id": "BsObjLampar00010",
+    "name": "Lámpara de mano",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Linterna de aceite de latón que rasga la niebla y la penumbra de las callejuelas de Heliwyr.</p>"
+    }
+  },
+  {
+    "_id": "BsObjMonocu00011",
+    "name": "Monóculo",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/objeto.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "ninguno",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Lente tallada con precisión para observar horrores lejanos, inscripciones ocultas o detalles extraños.</p>"
+    }
+  },
+  {
+    "_id": "BsObjPiedra00012",
+    "name": "Piedra de sangre",
+    "type": "objeto",
+    "img": "systems/bloodstone/assets/icons/piedra-sangre.svg",
+    "system": {
+      "categoria": "herramienta",
+      "usaBandolera": false,
+      "efectoAuto": "piedraSangre",
+      "usos": { "value": 0, "max": 0 },
+      "cantidad": 1,
+      "descripcion": "<p>Una vez por cacería, puedes utilizar tu piedra de sangre para visitar <strong>El Taller</strong> a través de un viaje onírico.</p>"
+    }
+  }
+]

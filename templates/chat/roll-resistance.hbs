@@ -1,0 +1,34 @@
+<div class="bs-chat-card bs-chat-roll">
+  <header class="bs-chat-header">
+    <h3 class="bs-chat-title">{{title}}</h3>
+    <div class="bs-chat-subtitle">Acción de Supervivencia</div>
+  </header>
+
+  <div class="bs-chat-outcome bs-outcome-{{outcomeClass}}">
+    <span>{{outcomeTitle}}</span>
+  </div>
+
+  <div class="bs-chat-breakdown">
+    {{#each breakdown}}
+    <span class="bs-break-chip"><strong>{{value}}</strong> {{label}}</span>
+    {{/each}}
+    {{#if zeroMode}}
+    <span class="bs-break-chip bs-break-zero">0d: 2d6 (menor)</span>
+    {{/if}}
+  </div>
+
+  <p class="bs-chat-message">{{message}}</p>
+
+  {{#if sangreRecuperada}}
+  <div class="bs-chat-notice bs-notice-blood"><i class="fas fa-tint"></i> +1 punto de Sangre recuperado automáticamente.</div>
+  {{/if}}
+  {{#if aguanteRepuesto}}
+  <div class="bs-chat-notice"><i class="fas fa-sync-alt"></i> Aguante repuesto al máximo tras resistir.</div>
+  {{/if}}
+
+  <ol class="bs-chat-dice">
+    {{#each dice}}
+    <li class="bs-die bs-die-{{cssClass}}">{{value}}</li>
+    {{/each}}
+  </ol>
+</div>

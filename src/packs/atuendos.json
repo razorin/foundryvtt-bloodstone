@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "BsAtuCaball00001",
+    "name": "Caballero",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "Protege sin sufrir consecuencias",
+      "bonoAtributo": "",
+      "descripcion": "<p>Ropajes reforzados con placas ornamentadas de antigua caballería. <strong>Armadura especial:</strong> tacha la casilla especial para proteger a otro cazador sin sufrir consecuencias.</p>"
+    }
+  },
+  {
+    "_id": "BsAtuCazado00002",
+    "name": "Cazador",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "Evita daño en combate",
+      "bonoAtributo": "",
+      "descripcion": "<p>Gabardina de cuero curtido y capa raída, diseñada para las calles ensangrentadas de Heliwyr. <strong>Armadura especial:</strong> tacha la casilla especial para evitar daño en combate.</p>"
+    }
+  },
+  {
+    "_id": "BsAtuEstudi00003",
+    "name": "Estudiante",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "+1d a tiradas de Ingenio",
+      "bonoAtributo": "ingenio",
+      "descripcion": "<p>Uniforme académico de la universidad, impregnado de tinta y polvo de archivos prohibidos. <strong>Armadura especial:</strong> tacha la casilla especial para añadir <strong>+1d</strong> a una tirada de Ingenio.</p>"
+    }
+  },
+  {
+    "_id": "BsAtuNoble000004",
+    "name": "Noble",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "+1d a tiradas de Voluntad",
+      "bonoAtributo": "voluntad",
+      "descripcion": "<p>Atavío aristocrático de terciopelo oscuro y brocados plateados que impone respeto incluso ante la locura. <strong>Armadura especial:</strong> tacha la casilla especial para añadir <strong>+1d</strong> a una tirada de Voluntad.</p>"
+    }
+  },
+  {
+    "_id": "BsAtuSacerd00005",
+    "name": "Sacerdote",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "Evita una consecuencia arcana",
+      "bonoAtributo": "",
+      "descripcion": "<p>Vestiduras ceremoniales bordadas con sellos protectores contra la influencia de los antiguos. <strong>Armadura especial:</strong> tacha la casilla especial para evitar una consecuencia arcana.</p>"
+    }
+  },
+  {
+    "_id": "BsAtuVerdug00006",
+    "name": "Verdugo",
+    "type": "atuendo",
+    "img": "systems/bloodstone/assets/icons/atuendo.svg",
+    "system": {
+      "equipado": false,
+      "armaduraComun": { "value": 2, "max": 2 },
+      "armaduraEspecial": { "value": 1, "max": 1 },
+      "habilidadEspecial": "Evita daño mental",
+      "bonoAtributo": "",
+      "descripcion": "<p>Atuendo severo y capucha sombría de quienes ejecutan sentencias sin pestañear. <strong>Armadura especial:</strong> tacha la casilla especial para evitar daño mental.</p>"
+    }
+  }
+]
